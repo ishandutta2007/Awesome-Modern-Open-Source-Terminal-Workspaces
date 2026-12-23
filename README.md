@@ -84,6 +84,7 @@ The premier open-source terminal emulators, workspaces, multiplexers, and remote
 | **[Rio Terminal](https://github.com/raphamorim/rio)** | [![Stars](https://img.shields.io/github/stars/raphamorim/rio?style=social&color=white)](https://github.com/raphamorim/rio/stargazers) | Rust / WebGPU | Hardware-accelerated GPU terminal built with `wgpu`, running smoothly on desktop operating systems and in web browsers via WASM. |
 | **[Contour](https://github.com/contour-terminal/contour)** | [![Stars](https://img.shields.io/github/stars/contour-terminal/contour?style=social&color=white)](https://github.com/contour-terminal/contour/stargazers) | C++20 / OpenGL | High-DPI modern C++ terminal emulator with full VT conformance, Sixel/Kitty graphics, and configurable key actions. |
 | **[Extraterm](https://github.com/sedwards2009/extraterm)** | [![Stars](https://img.shields.io/github/stars/sedwards2009/extraterm?style=social&color=white)](https://github.com/sedwards2009/extraterm/stargazers) | TypeScript | Swiss Army chainsaw terminal emulator with command isolation frames, text output editing, and image/PDF previews. |
+| **[AkiTTY](https://github.com/defai-digital/akitty)** | [![Stars](https://img.shields.io/github/stars/defai-digital/akitty?style=social&color=white)](https://github.com/defai-digital/akitty/stargazers) | Swift / Rust / Metal | Free MIT-licensed terminal for Apple silicon macOS, with persistent local and Linux SSH shells, optional phone access, and opt-in review of supported agent Bash requests. |
 
 ---
 
